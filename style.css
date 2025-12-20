@@ -7,6 +7,30 @@ body{
     background: #ecf4fb;
     font-family: 'Times New Roman', Times, serif;
 }
+body.dark{
+  background: #121212;
+  color: #eee;
+}
+body.dark .header p{
+  color: #bbb;
+}
+.dark-toggle{
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #333;
+  color: #fff;
+  border: none;
+  font-size: 22px;
+  padding: 10px 14px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 200;
+}
+body.dark .dark-toggle{
+  background: #eee;
+  color: #000;
+}
 .header{
   text-align: center;
   padding: 40px 20px 20px;
@@ -15,9 +39,26 @@ body{
   font-size: 2.5rem;
   color: #333;
 }
-.header p{
-  color: #666;
+.filter-container{
+  text-align: center;
+  margin: 20px 0;
 }
+.filter-btn{
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 20px;
+  border: 2px solid #4a90e2;
+  background: transparent;
+  color: #4a90e2;
+  cursor: pointer;
+}
+
+.filter-btn.active,
+.filter-btn:hover{
+  background: #4a90e2;
+  color: #fff;
+}
+
 .gallery{
     width: 80%;
     margin: 100px auto 50px;
@@ -73,11 +114,12 @@ body{
   border: none;
   color: #fff;
   font-size: 40px;
-  cursor: pointer;
   width: 60px;
-    height: 60px;
-    border-radius: 50%;
+  height: 60px;
+  border-radius: 50%;
+  cursor: pointer;
 }
+
 .prev{
      left: 10%; 
     }
@@ -85,18 +127,7 @@ body{
      right: 10%;
      }
 @media(max-width: 768px){
-  .gallery{
-    width: 90%;
-  }
+  .gallery{ width: 90%; }
   .prev{ left: 5%; }
   .next{ right: 5%; }
-}
-@media(max-width: 480px){
-  .gallery{
-    width: 95%;
-    grid-template-columns: 1fr;
-  }
-  .header h1{
-    font-size: 1.6rem;
-  }
 }

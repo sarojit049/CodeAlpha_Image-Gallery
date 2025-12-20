@@ -8,10 +8,18 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <button class="dark-toggle" onclick="toggleDarkMode()">🌙</button>
     <div class="header">
         <h1>📸My Image Gallery</h1>
         <p>Click on my image to view in full size</p>
     </div>
+     <div class="filter-container">
+    <button class="filter-btn active" onclick="filterImages('all', this)">All</button>
+    <button class="filter-btn" onclick="filterImages('nature', this)">Nature</button>
+    <button class="filter-btn" onclick="filterImages('travel', this)">Travel</button>
+    <button class="filter-btn" onclick="filterImages('family', this)">Family</button>
+    <button class="filter-btn" onclick="filterImages('Tech', this)">Tech</button>
+  </div>
     <div class="full-img" id="lightbox">
         <span class="close-btn material-symbols-outlined" onclick="closeImg()">close</span>
         <button class="nav prev" onclick="prevImg()">◀</button>
@@ -19,16 +27,25 @@
         <button class="nav next" onclick="nextImg()">▶</button>
     </div>
     <div class="gallery">
-        <img src="img1.jpg" alt="Photo 1" onclick="openImg(this)">
-        <img src="img2.jpg" alt="Photo 2" onclick="openImg(this)">
-        <img src="img3.jpg" alt="Photo 3" onclick="openImg(this)">
-        <img src="img4.jpg" alt="Photo 4" onclick="openImg(this)">
-        <img src="img5.jpg" alt="Photo 5" onclick="openImg(this)">
+        <img src="img1.jpg" alt="Photo 1" data-category="Tech" onclick="openImg(this)">
+        <img src="img2.jpg" alt="Photo 2" data-category="Tech" onclick="openImg(this)">
+        <img src="img3.jpg" alt="Photo 3" data-category="Tech" onclick="openImg(this)">
+        <img src="img4.jpg" alt="Photo 4" data-category="travel" onclick="openImg(this)">
+        <img src="img5.jpg" alt="Photo 5" data-category="travel" onclick="openImg(this)">
         <img src="img6.jpg" alt="Photo 6" onclick="openImg(this)">
-        <img src="img7.jpg" alt="Photo 7" onclick="openImg(this)">
+        <img src="img7.jpg" alt="Photo 7" data-category="family" onclick="openImg(this)">
         <img src="img8.jpg" alt="Photo 8" onclick="openImg(this)">
         <img src="img9.jpg" alt="Photo 9" onclick="openImg(this)">
-        <img src="img10.jpg" alt="Photo 10" onclick="openImg(this)">
+        <img src="img10.jpg" alt="Photo 10" data-category="Tech" onclick="openImg(this)">
+        <img src="nature1.jpg" data-category="nature" onclick="openImg(this)">
+        <img src="nature2.jpg" data-category="nature" onclick="openImg(this)">
+         <img src="nature3.jpg" data-category="nature" onclick="openImg(this)">
+          <img src="travel1.jpg" data-category="travel" onclick="openImg(this)">
+           <img src="travel2.jpg" data-category="travel" onclick="openImg(this)">
+            <img src="travel3.jpg" data-category="travel" onclick="openImg(this)">
+             <img src="fam1.jpg" data-category="family" onclick="openImg(this)">
+             <img src="fam2.jpg" data-category="family" onclick="openImg(this)">
+             <img src="fam4.jpg" data-category="family" onclick="openImg(this)">
     </div>
     <script src="script.js"></script>
 </body>
